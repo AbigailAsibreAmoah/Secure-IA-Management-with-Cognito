@@ -1,0 +1,7 @@
+# Copy this file to terraform.tfvars and customize the values
+
+aws_region = "us-east-1"
+project_name = "secure-auth"
+environment = "dev"
+cognito_domain_prefix = "secure-auth-app"
+api_stage_name = "v1"
